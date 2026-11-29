@@ -35,3 +35,23 @@ for i in range(n):
     a = b 
     b = c
     
+
+
+n = input()
+reverse = ""
+for digit in n:
+    reverse = digit + reverse 
+
+print(reverse)
+
+
+
+year = int(input())
+if year % 400 == 0 :
+    print("Leap year")
+elif year % 100 == 0 :
+    print("Not leap year")
+elif year % 4 == 0 :
+    print("Leap year")
+else:
+    print("Not leap year")

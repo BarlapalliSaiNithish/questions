@@ -55,3 +55,21 @@ elif year % 4 == 0 :
     print("Leap year")
 else:
     print("Not leap year")
+
+
+n = input()
+reverse = ""
+for digit in n :
+    reverse = digit + reverse 
+if n == reverse :
+    print("It is a palindrome")
+else :
+    print("Not a palindrome")
+
+
+n = input()
+total = 0 
+for digit in n :
+    total = total + int(digit)
+
+print(total)

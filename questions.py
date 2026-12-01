@@ -73,3 +73,29 @@ for digit in n :
     total = total + int(digit)
 
 print(total)
+
+
+a = int(input())
+b = int(input())
+x = a 
+y = b 
+while b != 0:
+    r = a % b 
+    a = b 
+    b = r 
+
+gcd = a 
+lcm = (x * y) // gcd 
+print(gcd)
+print(lcm)
+
+
+
+a = input()
+a = a.lower()
+count = 0
+for letter in a:
+    if letter == "a" or letter == "e" or letter == "i" or letter == "o" or letter == "u" :
+        count = count + 1
+
+print(count)

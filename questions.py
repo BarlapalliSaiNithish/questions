@@ -99,3 +99,14 @@ for letter in a:
         count = count + 1
 
 print(count)
+
+
+n = int(input())
+for i in range(1,n+1):
+    print("*" * i)
+
+
+a = int(input())
+while a >= 1 :
+    print("*" * a)
+    a = a - 1

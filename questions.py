@@ -110,3 +110,26 @@ a = int(input())
 while a >= 1 :
     print("*" * a)
     a = a - 1
+
+
+n = int(input())
+for i in range(1, n+1):
+    spaces = "" * (n-i)
+    stars = "*" * (2*i-1)
+    result = spaces + stars 
+    print(result)
+
+
+n = int(input())
+for i in range(1, n+1):
+   spaces = "" * (n-i)
+   stars = "*" * (2*i-1)
+   result = spaces + stars 
+   print(result)
+
+for i in range(n-1, 0, -1):
+   spaces = "" * (n-i)
+   stars = "*" * (2*i-1)
+   result = spaces + stars 
+   print(result)
+

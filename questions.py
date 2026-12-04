@@ -133,3 +133,23 @@ for i in range(n-1, 0, -1):
    result = spaces + stars 
    print(result)
 
+
+n = int(input())
+for i in range(1, n+1):
+    for j in range(1, i+1):
+        print(j, end = "")
+    print()
+
+
+
+n = int(input())
+num = 1
+for i in range(1, n+1):
+    for j in range(1, i+1):
+        print(num, end = " ")
+        num = num + 1
+    print()
+
+
+
+

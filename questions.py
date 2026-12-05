@@ -152,4 +152,25 @@ for i in range(1, n+1):
 
 
 
+a = input()
+reverse = ""
+for letter in a :
+    reverse = letter + reverse 
+print(reverse)
+
+
+
+a = input()
+a = a.lower()
+reverse = ""
+for letter in a :
+    reverse = letter + reverse 
+
+if a == reverse :
+    print("Palindrome")
+else :
+    print("Not Palindrome")
+
+
+
 

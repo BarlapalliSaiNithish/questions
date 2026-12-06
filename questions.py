@@ -172,5 +172,20 @@ else :
     print("Not Palindrome")
 
 
+a = input()
+characters = len(a)
+words = len(a.split())
+sentences = a.count(".") + a.count("?") + a.count("!")
+print(characters)
+print(words)
+print(sentences)
 
 
+a = input()
+a = a.lower()
+b = "aeiou"
+result = ""
+for i in a:
+    if i not in b :
+        result = result + i 
+print(result)

@@ -189,3 +189,28 @@ for i in a:
     if i not in b :
         result = result + i 
 print(result)
+
+
+a = input()
+b = {}
+for ch in a :
+    if ch not in b:
+        b[ch] = 1 
+    else:
+        b[ch] = b[ch] + 1 
+
+for ch in b :
+    print(ch, b[ch])
+
+
+
+a = input()
+b = input()
+
+if len(a) != len(b):
+    print("Not Anagram")
+else :
+    if sorted(a) == sorted(b):
+        print("Anagram")
+    else :
+        print("Not Anagram")

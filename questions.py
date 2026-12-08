@@ -214,3 +214,41 @@ else :
         print("Anagram")
     else :
         print("Not Anagram")
+
+
+a = input()
+for ch in a :
+    count = 0 
+
+    for i in a :
+        if ch == i :
+            count = count + 1 
+
+    if count == 1 :
+        print("First non - repeating character:", ch)
+        break 
+else :
+    print("No non-repeating character found")
+
+
+
+a = input()
+
+upper = ""
+for ch in a :
+    if ch >= 'a' and ch <= 'z' :
+        upper = upper + chr(ord(ch) - 32) 
+    else :
+        upper = upper + ch 
+print(upper)
+
+
+lower = ""
+for ch in a :
+    if ch >= 'A' and ch <= 'Z' :
+        lower = lower + chr(ord(ch) + 32) 
+    else :
+        lower = lower + ch 
+print(lower)
+
+

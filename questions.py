@@ -242,7 +242,6 @@ for ch in a :
         upper = upper + ch 
 print(upper)
 
-
 lower = ""
 for ch in a :
     if ch >= 'A' and ch <= 'Z' :
@@ -251,4 +250,22 @@ for ch in a :
         lower = lower + ch 
 print(lower)
 
+
+a = input()
+result = ""
+for i in a:
+    if i not in result:
+        result = result + i 
+
+print(result)
+
+
+a = input()
+words = a.split()
+longest = ""
+for i in words:
+    if len(i) > len(longest):
+        longest = i 
+
+print(longest)
 

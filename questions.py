@@ -269,3 +269,24 @@ for i in words:
 
 print(longest)
 
+
+
+array = list(map(int,input().split()))
+mx = array[0]
+mn = array[0]
+for x in array:
+    if x > mx :
+        mx = x 
+    if x < mn :
+        mn = x
+
+print("Maximum:", mx)
+print("Minimum:", mn)
+
+
+array = list(map(int,input().split()))
+reverse = []
+for x in array :
+    reverse = [x] + reverse 
+
+print(reverse)

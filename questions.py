@@ -290,3 +290,21 @@ for x in array :
     reverse = [x] + reverse 
 
 print(reverse)
+
+
+array = list(map(int,input().split()))
+array.sort()
+largest = array[-1]
+second = array[-2]
+print(largest)
+print(second)
+
+
+
+array = list(map(int,input().split()))
+for i in range(len(array)):
+    for j in range(len(array)-1):
+        if array[j] > array[j + 1]:
+            array[j] , array[j + 1] = array[j + 1] , array[j]
+
+print("sorted array:", array)

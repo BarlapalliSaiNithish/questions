@@ -308,3 +308,26 @@ for i in range(len(array)):
             array[j] , array[j + 1] = array[j + 1] , array[j]
 
 print("sorted array:", array)
+
+
+
+array = list(map(int,input().split()))
+for i in range(len(array)):
+    for j in range(i + 1, len(array)):
+        if array[i] > array[j]:
+            array[i], array[j] = array[j], array[i]
+print("sorted array:", array)
+
+
+
+array = list(map(int,input().split()))
+for i in range(1, len(array)):
+    j = i
+    while j > 0 and array[j] < array[j - 1]:
+        array[j], array[j - 1] = array[j - 1], array[j]
+        j = j - 1 
+print("sorted array:", array)
+
+
+
+

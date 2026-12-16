@@ -330,4 +330,32 @@ print("sorted array:", array)
 
 
 
+arr = list(map(int,input().split()))
+pivot = arr[0]
+left = []
+right = []
+for x in arr[1:]:
+    if x < pivot:
+        left.append(x)
+    else:
+        right.append(x)
+left.sort()
+right.sort()
+result = left + [pivot] + right 
+print("sorted array:", result)
 
+
+arr = list(map(int,input().split()))
+mid = len(arr)//2
+left = arr[:mid]
+right = arr[mid:]
+left.sort()
+right.sort()
+result = []
+while left and right:
+    if left[0] < right[0]:
+        result.append(left.pop())
+    else:
+        result.append(right.pop(0))
+result = result + left + right 
+print("sorted array:", result)

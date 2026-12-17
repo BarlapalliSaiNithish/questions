@@ -359,3 +359,30 @@ while left and right:
         result.append(right.pop(0))
 result = result + left + right 
 print("sorted array:", result)
+
+
+
+
+array = list(map(int,input().split()))
+result = []
+for x in array:
+    if x not in result:
+        count = 0 
+
+        for i in array:
+            if x == i:
+                count = count + 1 
+
+        pair = [x,count]
+        result.append(pair)
+
+print(result)
+
+
+
+array = list(map(int,input().split()))
+result = []
+for x in array:
+    if x not in result:
+        result.append(x)
+print(result)

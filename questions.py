@@ -363,21 +363,22 @@ print("sorted array:", result)
 
 
 
-array = list(map(int,input().split()))
+array = list(map(int, input().split()))
+checked = []
 result = []
-for x in array:
-    if x not in result:
-        count = 0 
 
+for x in array:
+    if x not in checked:
+        count = 0
         for i in array:
             if x == i:
-                count = count + 1 
+                count = count + 1
 
-        pair = [x,count]
+        pair = [x, count]
         result.append(pair)
+        checked.append(x)
 
 print(result)
-
 
 
 array = list(map(int,input().split()))

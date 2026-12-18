@@ -387,3 +387,34 @@ for x in array:
     if x not in result:
         result.append(x)
 print(result)
+
+
+array = list(map(int,input().split()))
+search = int(input())
+length = len(array)
+for i in range(length):
+    if array[i] == search:
+        print("Found",i)
+        break
+else:
+    print("Not Found")
+
+
+
+array = list(map(int,input().split()))
+search = int(input())
+a = 0
+b = len(array)
+c = b - 1
+
+while a <= c:
+    d = (a + c) // 2
+    if array[d] == search :
+        print("Found",d)
+        break
+    elif array[d] < search:
+        a = d + 1 
+    else:
+        c = d - 1
+else:
+    print("Not found")

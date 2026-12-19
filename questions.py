@@ -418,3 +418,37 @@ while a <= c:
         c = d - 1
 else:
     print("Not found")
+
+
+def linear_search(array, search):
+    for i in range(len(array)):
+        if array[i] == search:
+            print("Found at", i)
+            break
+    else:
+        print("Not Found")
+
+array = list(map(int, input().split()))
+search = int(input())
+linear_search(array, search)
+
+
+def binary_search(array, search):
+    a = 0
+    b = len(array)
+    c = b - 1
+    while a <= c:
+        d = (a + c) // 2
+        if array[d] == search:
+            print("Found at", d)
+            break
+        elif array[d] < search:
+            a = d + 1
+        else:
+            c = d - 1
+    else:
+        print("Not Found")
+
+array = list(map(int, input().split()))
+search = int(input())
+binary_search(array, search)

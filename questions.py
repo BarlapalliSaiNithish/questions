@@ -452,3 +452,14 @@ def binary_search(array, search):
 array = list(map(int, input().split()))
 search = int(input())
 binary_search(array, search)
+
+
+class Student:
+    def _int_(self,name,age):
+        self.name = name 
+        self.age = age 
+s1 = Student("Ravi",18)
+s2 = Student("Priya",19)
+
+print(s1.name,s1.age)
+print(s2.name,s2.age)

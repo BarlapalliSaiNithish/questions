@@ -455,7 +455,7 @@ binary_search(array, search)
 
 
 class Student:
-    def _int_(self,name,age):
+    def _init_(self,name,age):
         self.name = name 
         self.age = age 
 s1 = Student("Ravi",18)

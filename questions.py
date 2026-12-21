@@ -463,3 +463,22 @@ s2 = Student("Priya",19)
 
 print(s1.name,s1.age)
 print(s2.name,s2.age)
+
+
+
+class Employee:
+    def _init_(self, emp_id, name, salary):
+        self.emp_id = emp_id
+        self.name = name 
+        self.salary = salary 
+
+    def display(self):
+        print("ID:", self.emp_id)
+        print("Name:", self.name)
+        print("Salary:", self.salary)
+
+e1 = Employee(101, "Rahul", 25000)
+e2 = Employee(102, "Priya", 30000)
+
+e1.display()
+e2.display()

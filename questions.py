@@ -482,3 +482,29 @@ e2 = Employee(102, "Priya", 30000)
 
 e1.display()
 e2.display()
+
+
+class BankAccount:
+    def __init__(self):
+        self.__balance = 1000
+
+    @property
+    def balance(self):
+        return self.__balance
+
+    @balance.setter
+    def balance(self, amount):
+        if amount >= 0:
+            self.__balance = amount
+        else:
+            print("Invalid balance")
+
+acc = BankAccount()
+
+print(acc.balance)
+
+acc.balance = 5000
+print(acc.balance)
+
+acc.balance = -100
+print(acc.balance)
